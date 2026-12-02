@@ -1,0 +1,4 @@
+a sound system by walking/running
+an optional boss that gets triggered if making too much noise (A reason to use the walk instead of run)
+For that boss, save a spirit called the fool, whom no one really likes (hence why it is optional)
+Get an achievement called: Hero | description: save everyone
